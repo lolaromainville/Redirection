@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redirection...</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      background: #f5f5f5;
+    }
+    p {
+      color: #555;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <p>Chargement de l'étude, veuillez patienter...</p>
+  <script>
+    var liens = [
+      "https://etudelolaromainville.limesurvey.net/538736?lang=fr&newtest=Y",
+      "https://etudelolaromainville.limesurvey.net/914345?lang=fr&newtest=Y",
+      "https://etudelolaromainville.limesurvey.net/731394?lang=fr&newtest=Y"
+    ];
+    var tirage = Math.floor(Math.random() * liens.length);
+    window.location.href = liens[tirage];
+  </script>
+</body>
+</html>
